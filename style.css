@@ -167,25 +167,19 @@ nav a:hover {
 /* PROFILE PLACEHOLDER */
 
 .profile-placeholder {
-    text-align: center;
-    color: var(--muted);
-    font-size: 11px;
-    letter-spacing: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.profile-circle {
-    width: 210px;
-    height: 210px;
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
     border-radius: 50%;
-    border: 2px solid var(--accent);
-    display: grid;
-    place-items: center;
-    font-size: 90px;
-    color: var(--accent);
-    margin-bottom: 15px;
-    background: var(--card);
+    border: 3px solid #C5F467;
+    display: block;
 }
-
 
 /* ABOUT */
 
